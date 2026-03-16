@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Produktów - Gwiezdny Sklep</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm mb-4">
+        <div class="container">
+            <a class="navbar-brand nawigacja-logo" href="index.html">GWIEZDNY SKLEP</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Strona Główna</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lista.html">Produkty</a></li>
+                    <li class="nav-item"><a class="nav-link" href="koszyk.html">Koszyk</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted small" href="panel_produkty.html">Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 class="mb-4">Nasze Wszystkie Produkty</h2>
+
+        <div class="row mb-5">
+            <div class="col-md-7 mb-3">
+                <div class="input-group">
+                    <input type="text" class="form-control" name="szukaj" placeholder="Wpisz czego szukasz...">
+                    <button class="btn btn-primary px-4" type="button">Szukaj</button>
+                </div>
+            </div>
+            <div class="col-md-5 mb-3 text-md-end">
+                <div class="btn-group">
+                    <button class="btn btn-light border dropdown-toggle" data-bs-toggle="dropdown">Kategorie</button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Elektronika</a></li>
+                        <li><a class="dropdown-item" href="#">Odzież</a></li>
+                        <li><a class="dropdown-item" href="#">Akcesoria</a></li>
+                    </ul>
+                </div>
+                <div class="btn-group ms-2">
+                    <button class="btn btn-light border dropdown-toggle" data-bs-toggle="dropdown">Sortowanie</button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Od najtańszych</a></li>
+                        <li><a class="dropdown-item" href="#">Od najdroższych</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-3 col-6">
+                <div class="card h-100 karta-produktu shadow-sm">
+                    <img src="https://picsum.photos/seed/p1/300/200" class="card-img-top" alt="Rękawice">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Rękawice EVA</h6>
+                        <p class="small text-muted mb-2">Akcesoria</p>
+                        <p class="fw-bold text-primary mb-3">599 PLN</p>
+                        <a href="koszyk.html" class="btn btn-sm btn-outline-primary w-100">Do koszyka</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card h-100 karta-produktu shadow-sm">
+                    <img src="https://picsum.photos/seed/p2/300/200" class="card-img-top" alt="Kompas">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Kompas Gwiezdny</h6>
+                        <p class="small text-muted mb-2">Elektronika</p>
+                        <p class="fw-bold text-primary mb-3">150 PLN</p>
+                        <a href="koszyk.html" class="btn btn-sm btn-outline-primary w-100">Do koszyka</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card h-100 karta-produktu shadow-sm">
+                    <img src="https://picsum.photos/seed/p3/300/200" class="card-img-top" alt="Kask">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Kask Ochronny</h6>
+                        <p class="small text-muted mb-2">Odzież</p>
+                        <p class="fw-bold text-primary mb-3">420 PLN</p>
+                        <a href="koszyk.html" class="btn btn-sm btn-outline-primary w-100">Do koszyka</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card h-100 karta-produktu shadow-sm">
+                    <img src="https://picsum.photos/seed/p4/300/200" class="card-img-top" alt="Buty">
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Buty Magnetyczne</h6>
+                        <p class="small text-muted mb-2">Odzież</p>
+                        <p class="fw-bold text-primary mb-3">1200 PLN</p>
+                        <a href="koszyk.html" class="btn btn-sm btn-outline-primary w-100">Do koszyka</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="mt-5 mb-5">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled"><a class="page-link" href="#">Poprzednia</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">Następna</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <footer class="stopka-strony text-center">
+        <div class="container py-3">
+            <p class="mb-0 small text-white-50">&copy; 2026 Gwiezdny Sklep</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

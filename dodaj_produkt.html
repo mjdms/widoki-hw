@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nowy Produkt - Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="panel_produkty.html">ADMIN PANEL</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row">
+            <div class="col-md-9 mx-auto">
+                <div class="card p-4 shadow-sm border-0">
+                    <h3 class="mb-4">Dodawanie produktu</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small">Pełna nazwa</label>
+                            <input type="text" class="form-control" placeholder="np. Kask Star-1" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold small">Kategoria</label>
+                                <select class="form-select">
+                                    <option>Elektronika</option>
+                                    <option>Odzież</option>
+                                    <option>Akcesoria</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold small">Cena w PLN</label>
+                                <input type="number" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small">Opis produktu</label>
+                            <textarea class="form-control" rows="5" placeholder="Napisz coś o produkcie..."></textarea>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold small">Ilość sztuk</label>
+                                <input type="number" class="form-control" value="0" required>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <label class="form-label fw-bold small">Link do zdjęcia</label>
+                                <input type="url" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="border-top pt-3">
+                            <button type="submit" class="btn btn-success px-4 fw-bold">Dodaj towar</button>
+                            <a href="panel_produkty.html" class="btn btn-link text-secondary">Wróć wstecz</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

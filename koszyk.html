@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twój Koszyk - Gwiezdny Sklep</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm mb-4">
+        <div class="container">
+            <a class="navbar-brand nawigacja-logo" href="index.html">GWIEZDNY SKLEP</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Strona Główna</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lista.html">Produkty</a></li>
+                    <li class="nav-item"><a class="nav-link" href="koszyk.html">Koszyk</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 class="mb-4">Koszyk</h1>
+
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="card p-3 mb-3">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-2 col-3">
+                            <img src="https://picsum.photos/seed/p1/100/100" class="img-fluid rounded" alt="Produkt">
+                        </div>
+                        <div class="col-md-4 col-9">
+                            <div class="card-body py-1">
+                                <h6 class="card-title mb-1">Rękawice EVA</h6>
+                                <p class="small text-muted mb-0">Kod: EVA-001</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6 mt-3 mt-md-0">
+                            <div class="input-group input-group-sm">
+                                <button class="btn btn-outline-secondary">-</button>
+                                <input type="text" class="form-control text-center" value="1">
+                                <button class="btn btn-outline-secondary">+</button>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-4 mt-3 mt-md-0 text-end">
+                            <p class="fw-bold mb-0">599 PLN</p>
+                        </div>
+                        <div class="col-md-1 col-2 mt-3 mt-md-0 text-end">
+                            <button class="btn btn-link text-danger p-0"><i class="bi bi-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-3">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-2 col-3">
+                            <img src="https://picsum.photos/seed/p2/100/100" class="img-fluid rounded" alt="Produkt">
+                        </div>
+                        <div class="col-md-4 col-9">
+                            <div class="card-body py-1">
+                                <h6 class="card-title mb-1">Kompas Gwiezdny</h6>
+                                <p class="small text-muted mb-0">Kod: KMG-44</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6 mt-3 mt-md-0">
+                            <div class="input-group input-group-sm">
+                                <button class="btn btn-outline-secondary">-</button>
+                                <input type="text" class="form-control text-center" value="2">
+                                <button class="btn btn-outline-secondary">+</button>
+                            </div>
+                        </div>
+                        <div class="col-md-2 col-4 mt-3 mt-md-0 text-end">
+                            <p class="fw-bold mb-0">300 PLN</p>
+                        </div>
+                        <div class="col-md-1 col-2 mt-3 mt-md-0 text-end">
+                            <button class="btn btn-link text-danger p-0"><i class="bi bi-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card p-3 shadow-sm">
+                    <h5 class="mb-3">Podsumowanie</h5>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Wartość:</span>
+                        <span>899 PLN</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Dostawa:</span>
+                        <span>19 PLN</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between mb-4">
+                        <span class="fw-bold h5">Suma:</span>
+                        <span class="fw-bold h5 text-primary">918 PLN</span>
+                    </div>
+                    <a href="zamowienie.html" class="btn btn-primary w-100 py-2 fw-bold">Dostawa i płatność</a>
+                    <a href="lista.html" class="btn btn-link w-100 mt-2 text-secondary text-decoration-none small">Wróć do sklepu</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="stopka-strony text-center">
+        <div class="container">
+            <p>&copy; 2026 Gwiezdny Sklep</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
